@@ -67,7 +67,7 @@ const Dashboard = () => {
 
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+        <Tabs defaultValue="mood" className="w-full">
           {/* Navigation Tabs */}
           <TabsList className="grid grid-cols-7 gap-2 mb-8 p-2 bg-white/60 backdrop-blur-md rounded-2xl border border-indigo-100">
             <TabsTrigger value="mood" className="flex items-center space-x-2 rounded-xl">
