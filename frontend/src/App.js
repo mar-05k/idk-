@@ -55,7 +55,6 @@ const Dashboard = () => {
               <Button 
                 variant="outline" 
                 className="text-red-600 border-red-200 hover:bg-red-50"
-                onClick={() => setActiveTab('crisis')}
               >
                 <AlertCircle className="w-4 h-4 mr-2" />
                 Crisis Support
